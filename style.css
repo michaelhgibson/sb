@@ -1,0 +1,97 @@
+
+html,body{
+  margin:0;
+  height:100%;
+  overflow:hidden;
+  background:#000;
+  font-family:'Baloo 2', cursive;
+}
+
+canvas{
+  width:100vw;
+  height:100vh;
+  display:block;
+}
+
+.screen{
+  position:absolute;
+  inset:0;
+  background:linear-gradient(#ffd6e7,#fff);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.titleWrap{text-align:center;}
+
+.title{
+  color:#ffc83d;
+  font-weight:800;
+  font-size:72px;
+}
+
+.bloom{
+  display:block;
+  font-size:96px;
+}
+
+.sunO{
+  display:inline-block;
+  width:60px;
+  height:60px;
+  border-radius:50%;
+  background:radial-gradient(circle,#5a3218 30%,#ffcc4d 31%);
+  margin:0 6px;
+  position:relative;
+}
+
+.sunO::after{
+  content:'';
+  position:absolute;
+  bottom:-30px;
+  left:50%;
+  width:6px;
+  height:30px;
+  background:#2fa64a;
+  transform:translateX(-50%);
+}
+
+button{
+  margin-top:30px;
+  padding:14px 28px;
+  font-size:22px;
+  font-weight:800;
+  cursor:pointer;
+  border:none;
+  border-radius:12px;
+  background:#ffc83d;
+}
+
+#noteModal{
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,.5);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.paper{
+  background:#fff4dc;
+  padding:25px;
+  border-radius:16px;
+  width:420px;
+  position:relative;
+}
+
+#closeNote{
+  position:absolute;
+  right:12px;
+  top:8px;
+  font-size:22px;
+  border:none;
+  background:none;
+  cursor:pointer;
+}
+
+.hidden{display:none;}

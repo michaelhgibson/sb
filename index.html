@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SUNFLOWER BLOOM</title>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <canvas id="game"></canvas>
+
+  <div id="titleScreen" class="screen">
+    <div class="titleWrap">
+      <div class="title">
+        <span>SUNFLOWER</span>
+        <span class="bloom">
+          BL<span class="sunO"></span><span class="sunO"></span>M
+        </span>
+      </div>
+      <button id="startBtn">START</button>
+    </div>
+  </div>
+
+  <div id="noteModal" class="hidden">
+    <div class="paper">
+      <button id="closeNote">×</button>
+      <div class="paperInner">
+        <div class="paperTitle">dear kaitlin,</div>
+        <div id="noteText"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
